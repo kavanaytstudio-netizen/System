@@ -1,0 +1,5 @@
+requests
+qrcode
+gTTS
+yt-dlp
+telethon
